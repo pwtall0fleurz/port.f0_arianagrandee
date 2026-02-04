@@ -117,3 +117,179 @@ nav ul li a.active {
     font-size: 22px;
     color: white;
 }
+/* =====================
+   GLOBAL RESET
+===================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Times New Roman", serif;
+  background-color: #fff7f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+.navbar-brand {
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+}
+
+.navbar-nav .nav-link {
+  font-size: 0.95rem;
+  margin: 0 8px;
+}
+
+.navbar-nav .nav-link:hover {
+  opacity: 0.8;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2rem;
+  margin: 1.5rem 0;
+}
+
+h2 {
+  text-align: center;
+  font-size: 1.3rem;
+  font-weight: normal;
+  margin-bottom: 1rem;
+}
+
+p {
+  font-size: 0.95rem;
+  text-align: justify;
+}
+
+section {
+  padding: 2rem 0;
+}
+
+.jumbotron {
+  padding: 1.5rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.img-thumbnail {
+  border-radius: 12px;
+}
+
+.card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-img-top {
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.card-body {
+  text-align: center;
+}
+
+.card-text {
+  font-size: 0.9rem;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 2rem 0;
+}
+
+.social-icons a {
+  font-size: 2rem;
+  color: #555;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.social-icons a:hover {
+  transform: scale(1.2);
+}
+
+h6 {
+  text-align: center;
+  font-size: 0.8rem;
+  margin: 3rem 0 1rem;
+  color: #666;
+}
+
+@media (max-width: 576px) {
+
+  h1 {
+    font-size: 1.4rem;
+  }
+
+  h2 {
+    font-size: 1.05rem;
+  }
+
+  p {
+    font-size: 0.85rem;
+  }
+
+  .navbar-brand {
+    font-size: 1.1rem;
+  }
+
+  .navbar-nav .nav-link {
+    padding: 10px 0;
+  }
+
+  .jumbotron {
+    padding: 1rem;
+  }
+
+  .social-icons a {
+    font-size: 1.6rem;
+  }
+}
+
+@media (min-width: 577px) and (max-width: 991px) {
+
+  h1 {
+    font-size: 1.7rem;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+  }
+
+  p {
+    font-size: 0.9rem;
+  }
+
+  .card-text {
+    font-size: 0.88rem;
+  }
+}
+
+@media (min-width: 992px) {
+
+  h1 {
+    font-size: 2.1rem;
+  }
+
+  h2 {
+    font-size: 1.35rem;
+  }
+
+  p {
+    font-size: 0.95rem;
+  }
+}
